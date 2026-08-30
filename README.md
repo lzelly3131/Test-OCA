@@ -10,7 +10,7 @@ El reto consta de 9 ejercicios distribuidos en 4 secciones (100 pts):
 |---|---|---|
 | [A-PHP](./A-PHP) | Backend PHP: seguridad, transacciones con PDO, lógica de negocio | 35 pts |
 | [B-SQL](./B-SQL) | Bases de datos: consultas T-SQL, traducción entre motores, rendimiento | 25 pts |
-| [C-React](./C-React) | Frontend: React hooks, Redux Toolkit, interceptores de Axios | 30 pts |
+| [C-Frontend](./C-Frontend) | Frontend: React hooks, Redux Toolkit, interceptores de Axios | 30 pts |
 | [D-Bonus](./D-Bonus) | Node.js / Socket.IO: comunicación en tiempo real | 10 pts |
 
 ## Resumen de lo trabajado
